@@ -1,0 +1,13 @@
+torch
+transformers
+mlflow
+scikit-learn
+imbalanced-learn
+gensim
+nltk
+emoji
+pandas
+numpy
+matplotlib
+ipykernel
+nbconvert

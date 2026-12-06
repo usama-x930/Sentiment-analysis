@@ -1,0 +1,21 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# MLflow store and large model files (recreated by running the notebook).
+# GitHub rejects files > 100 MB; the fine-tuned BERT weights are ~440 MB.
+mlartifacts/
+mlruns/
+models/
+mlflow.db
+mlflow_store.zip
+
+# course handout (not part of the implementation)
+paper/Assignment_2.pdf
+
+# Colab leftovers
+cloudflared
+*.log
+colab_full_export.zip
