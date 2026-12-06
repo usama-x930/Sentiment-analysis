@@ -26,6 +26,8 @@ the *leak-free* columns apply the same augmentation to the training split only.
 
 ![MLflow UI](screenshots/mlflow_runs.png)
 
+![MLflow run comparison](screenshots/mlflow_compare_runs.png)
+
 
 
 ## Running locally instead (optional)
